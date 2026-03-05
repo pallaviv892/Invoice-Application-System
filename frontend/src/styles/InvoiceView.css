@@ -1,0 +1,80 @@
+.invoice-view-container {
+  padding: 40px;
+  background: #f3f4f6;
+  min-height: 100vh;
+}
+
+.invoice-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.invoice-header h1 {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.status-badge.paid {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-badge.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-badge.overdue {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.back-btn {
+  padding: 8px 14px;
+  background: #1f2937;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.invoice-card {
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.section h3 {
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.grid {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  margin-bottom: 25px;
+}
+
+.total-section h2 {
+  margin-top: 10px;
+  color: #16a34a;
+}
+
+.loading {
+  padding: 40px;
+}

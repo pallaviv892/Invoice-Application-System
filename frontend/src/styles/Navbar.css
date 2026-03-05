@@ -1,0 +1,71 @@
+/* Navbar container */
+.navbar {
+  width: 100%;
+  background-color: #1e293b;
+  padding: 12px 40px;
+  display: flex;
+  justify-content: flex-end;   /* push items to right */
+  align-items: center;
+}
+
+/* Items wrapper */
+.nav-items {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: nowrap;           /* 🔥 prevents breaking */
+  white-space: nowrap;         /* 🔥 prevents text wrapping */
+}
+
+/* Links */
+.nav-items a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-items a:hover {
+  color: #60a5fa;
+}
+
+/* Notification Button */
+.notification-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  color: white;
+  position: relative;
+}
+
+/* Bell Icon */
+.bell-icon {
+  position: relative;
+  font-size: 18px;
+}
+
+/* Badge */
+.badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: red;
+  color: white;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* Logout button */
+.nav-items button {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.nav-items button:hover {
+  opacity: 0.85;
+}

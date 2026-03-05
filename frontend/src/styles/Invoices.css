@@ -1,0 +1,235 @@
+body {
+  background: #f3f4f6;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.invoice-container {
+  width: 95%;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.header-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.header-row h2 {
+  margin-right: auto;
+}
+
+.search-input {
+  width: 260px;
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+}
+
+.create-btn-top {
+  background: #2563eb;
+  color: white;
+  padding: 9px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.form-card {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.form-grid input {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.save-btn {
+  background: #16a34a;
+  color: white;
+  padding: 8px 20px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #14419c;
+}
+
+th, td {
+  padding: 14px;
+  border-top: 1px solid #0c49d6;
+}
+
+.action-cell {
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  padding: 5px 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 12px;
+  color: white;
+  cursor: pointer;
+}
+
+.view { background: #2563eb; }
+.edit { background: #16a34a; }
+.send { background: #6366f1; }
+.download { background: #7c3aed; }
+.delete { background: #dc2626; }
+
+.status-badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.paid { background: #d1fae5; color: #065f46; }
+.pending { background: #fef3c7; color: #92400e; }
+.overdue { background: #fee2e2; color: #991b1b; }
+.download-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.download-main-btn {
+  background: #111827;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.download-menu {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.download-menu button {
+  background: #f3f4f6;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.download-menu button:hover {
+  background: #e5e7eb;
+}
+.import-btn {
+  background: #6c5ce7;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  margin-left: 10px;
+}
+
+.import-btn:hover {
+  background: #5a4bd1;
+}
+
+.upload-btn {
+  background: #00b894;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.upload-btn:hover {
+  background: #00997a;
+}
+.action-cell {
+  display: flex;
+  gap: 6px;
+}
+
+.btn {
+  padding: 4px 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  color: white;
+  transition: 0.2s ease;
+}
+.btn.view {
+  background-color: #2563eb;
+}
+.btn.view:hover {
+  background-color: #1d4ed8;
+}
+.btn.edit {
+  background-color: #16a34a;
+}
+.btn.edit:hover {
+  background-color: #15803d;
+}
+.btn.send {
+  background-color: #7c3aed;
+}
+.btn.send:hover {
+  background-color: #6d28d9;
+}
+.btn.download {
+  background-color: #9333ea;
+}
+.btn.download:hover {
+  background-color: #7e22ce;
+}
+.btn.delete {
+  background-color: #dc2626;
+}
+.btn.delete:hover {
+  background-color: #b91c1c;
+}
+table thead th {
+    background-color: #1e293b;   
+    color: #ffffff;              
+    font-weight: 600;
+    padding: 12px;
+    text-align: left;
+}
+table thead {
+    border-bottom: 2px solid #3b82f6;
+}
